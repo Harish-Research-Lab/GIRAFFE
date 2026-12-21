@@ -2,6 +2,10 @@
 # **GIRAFFE**: Generic Interface Readily Accessible for Finite Elements
 <img src="./images/Giraffe.png" width="300">
 
+## Licence
+
+The [Harish Lab Proprietary Software Licence](LICENSE) applies only to the lab’s contributions to this fork, including its macOS changes. The [upstream licence and notices](LICENSE-UPSTREAM) cover the original GIRAFFE software by Alfredo Gay Neto and colleagues. Third-party materials retain their own terms.
+
 ## Table of contents
 - [Introduction](#introduction)
 - [Building and compiling](#building-and-compiling)
